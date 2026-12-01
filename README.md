@@ -27,10 +27,12 @@ and re-encoded to fit under the 1 MiB cap with no visible loss.
 
 ## How the program works
 
-`main.ts` (Node 22, standard library only, no network) copies the shipped
-picture `entry.png` to the output directory (`$MAKEFUN_OUTPUT_DIR`, or
-`/output`) as `entry.png`. The copy is byte-identical on every run, so the
-output is fully deterministic.
+`main.ts` (Node 22, standard library only, no network) first validates the
+shipped picture `entry.png` — PNG signature, IHDR dimensions exactly
+1024×1024, and size at most 1,048,576 bytes — and only then writes it to the
+output directory (`$MAKEFUN_OUTPUT_DIR`, or `/output`) as `entry.png`. On any
+failed check it prints an error and exits non-zero without writing anything.
+The copy is byte-identical on every run, so the output is fully deterministic.
 
 ## Files
 
