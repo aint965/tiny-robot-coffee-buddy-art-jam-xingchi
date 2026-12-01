@@ -1,0 +1,40 @@
+# Tiny Robot Coffee Buddy Art Jam
+
+![Bounty](https://img.shields.io/badge/bounty-Tiny%20Robot%20Coffee%20Buddy%20Art%20Jam-amber)
+![Format](https://img.shields.io/badge/format-1024x1024%20PNG-cream)
+![Size](https://img.shields.io/badge/size-under%201%20MiB-caramel)
+
+Entry for the make.fun competition
+[Tiny Robot Coffee Buddy Art Jam](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
+— one square picture of the cutest tiny robot buddy holding a cup of coffee.
+
+## The picture
+
+A tiny cream-and-copper robot buddy fills the frame, both little hands wrapped
+around a steaming ceramic cup of coffee — its left hand curled around the cup's
+handle. Big glossy amber eyes, a happy warm smile, a knitted caramel scarf, a
+coffee-bean badge on its chest, and a small antenna with a warm glowing tip
+give it its personality. Behind it, a soft blurred café in cream, amber and
+caramel, with warm golden light and gentle bokeh dots. No text: the character
+does all the talking, and the clean silhouette reads clearly even at icon size.
+
+## How it was made
+
+The picture was generated with an AI image generator and refined in a revision
+round (clearer grip on the cup handle, matching rounded feet, a smoother
+background so the silhouette stays crisp), then resized to exactly 1024×1024
+and re-encoded to fit under the 1 MiB cap with no visible loss.
+
+## How the program works
+
+`main.ts` (Node 22, standard library only, no network) copies the shipped
+picture `entry.png` to the output directory (`$MAKEFUN_OUTPUT_DIR`, or
+`/output`) as `entry.png`. The copy is byte-identical on every run, so the
+output is fully deterministic.
+
+## Files
+
+- `entry.png` — the entry picture (1024×1024 PNG, under 1 MiB)
+- `main.ts` — the entrypoint; copies `entry.png` to the output directory
+- `README.md` — this file
+- `LICENSE` — MIT
